@@ -1,4 +1,4 @@
-| Block Handlers | EntityHandlers |
+| Block Handlers | Entity Handlers |
 |----------|----------|
 | LiteFarmCompat::handleLitefarmCrop | ValhallaMMOCompat::handleVMMOEntity |
 | MinetorioCompat::handleMTDisplay | ItemsAdderCompat::handleIAEntity |
