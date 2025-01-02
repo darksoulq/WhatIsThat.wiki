@@ -15,7 +15,7 @@ private static boolean handleMyBlock(Block block, Player player) {
     // Check if this block belongs to your blocks
     if (/* your condition */) {
         // Add your logic
-        WITAPI.updateBossbar(yourInfo, player); 
+        WITAPI.updateBar(yourInfo, player); 
         // `yourInfo` is the string shown on the boss bar.
         // `player` is the one received by the handler from the plugin.
 
@@ -63,7 +63,7 @@ public static boolean handleMTDisplay(Block block, Player player) {
 
         // Combine info and update the boss bar
         info.append(MTBlockPInfo).append(deviceName).append(MTBlockSInfo);
-        WAILAManager.updateBossBar(player, info.toString());
+        WAILAManager.setBar(player, info.toString());
         return true;
     }
 
@@ -78,7 +78,7 @@ Adding an entity handler follows the same principles. The key difference is that
 private static boolean handleMyEntity(Entity entity, Player player) {
     if (/* your condition */) {
         // Your logic here
-        WITAPI.updateBossbar(yourInfo, player);
+        WITAPI.updateBar(yourInfo, player);
         return true; // Successfully handled the entity
     }
 
@@ -91,3 +91,17 @@ Register the handler as follows:
 ```java
 WITAPI.addEntityHandler(YourClass::handleMyEntity);
 ```
+
+# How to remove a handler
+Removing a handler is very easy and can be done any time after registering it. There are two seperate methods for Entity and Block Handlers respectively.
+
+## Removing a Block Handler
+Remove the handler as follows:
+```java
+WITAPI.removeBlockHandler(YourClass::HandlerFunc)
+```
+
+## Removing a Entity Handler
+Remove the handler as follows:
+```java
+WITAPI.removeEntityHandler(YourClass::HandlerFunc)
