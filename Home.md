@@ -9,4 +9,5 @@ this wiki currently contains information on how to use the API of the plguin (ma
   - [Removing Handlers](https://github.com/darksoulq/WhatIsThat/wiki/API#how-to-remove-a-handler)
     - [Removing a Block Handler](https://github.com/darksoulq/WhatIsThat/wiki/API#removing-a-block-handler)
     - [Removing a Entity Handler](https://github.com/darksoulq/WhatIsThat/wiki/API#removing-a-entity-handler)
+
 [Default Handlers](https://github.com/darksoulq/WhatIsThat/wiki/Default-Handlers)
